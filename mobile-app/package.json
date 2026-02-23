@@ -1,0 +1,16 @@
+{
+  "name": "smart-parcel-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start"
+  },
+  "dependencies": {
+    "expo": "~52.0.18",
+    "expo-location": "~18.0.5",
+    "expo-router": "~4.0.11",
+    "react": "18.3.1",
+    "react-native": "0.76.5"
+  }
+}
